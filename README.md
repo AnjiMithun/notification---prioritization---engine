@@ -23,4 +23,4 @@ This project implements a Notification Prioritization Engine that classifies not
 - Google Colab
 
 ## Author
-Bhaskar Lakshmi
+Mithun P
